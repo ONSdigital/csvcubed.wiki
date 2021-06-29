@@ -33,7 +33,7 @@ If the user provides a `[SUPPRESS_OUTPUT] == TRUE` flag then no further column m
 // [1]
     {
         "titles": ["[COLUMN_TITLE]"],
-        "suppressOutput": "[SUPPRESS_OUTPUT]"
+        "suppressOutput": true
     },
 ```
 
