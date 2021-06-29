@@ -1,5 +1,3 @@
-# Cubes
-
 A data cube typically corresponds to a to a single CSV file and is represented as an element in the `CSVW`'s `tables` section. Some large cubes may be partitioned into multiple CSV files - this scenario is covered in the [slices](#slices) section.
 
 We require the following input from the user:
